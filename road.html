@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ko">
+<head><meta name="robots" content="noindex,nofollow"><script src="/naite-library/beta.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>나이테 Pick</title>
+<meta name="description" content="나이테가 5개월부터 읽혀 본 영어책과 영상.">
+<link rel="icon" href="favicon-32.png">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EFF1EA;--surface:#FCFCF8;--ink:#23291F;--soft:#4B5343;--line:#DDE1D4;--pine:#245648;--pine-soft:#E4EEE7;--clay-ink:#7A4520}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Sans KR',system-ui,-apple-system,sans-serif;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+.top{display:flex;justify-content:flex-end;padding:12px 0 0}
+.top a{font-size:.85rem;font-weight:700;color:var(--pine);text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 13px}
+.hero{padding:10px 0 2px}
+h1{font-family:'Gowun Batang',serif;font-size:26px;line-height:1.3;margin:0 0 4px}
+.hero p{margin:0;font-size:.98rem;color:var(--soft)}
+h2{font-family:'Gowun Batang',serif;font-size:20px;margin:22px 0 8px;color:var(--pine)}
+.it{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:8px}
+.it .h{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.it b{font-size:1.04rem}
+.it .k{font-size:.74rem;font-weight:700;color:var(--pine);background:var(--pine-soft);border-radius:6px;padding:1px 7px}
+.it p{margin:4px 0 0;font-size:.93rem;color:var(--soft)}
+.it .when{font-weight:800;color:var(--clay-ink)}
+.rp{font-weight:900;color:#23291F;font-size:.9rem}.it .h .rp{flex-basis:100%}.picks li .rp{display:block;margin:1px 0 2px}.bk .rp{display:block;font-size:.8rem;margin-top:2px}
+.it .date{font-size:.82rem}
+details.ag{margin-top:10px}
+details.ag>summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:11px 14px;-webkit-tap-highlight-color:transparent}
+details.ag>summary::-webkit-details-marker{display:none}
+details.ag>summary .an{font-family:'Gowun Batang',serif;font-size:20px;font-weight:700;color:var(--pine)}
+details.ag>summary .ar{font-size:.85rem;font-weight:700;color:var(--soft)}
+details.ag>summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2.4px solid var(--pine);border-bottom:2.4px solid var(--pine);transform:rotate(45deg);margin-top:-4px;transition:transform .15s}
+details.ag[open]>summary{background:var(--pine-soft);border-color:#C9DCCF}
+details.ag[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+details.ag>.it:last-child{margin-bottom:6px}
+h2 small{font-family:'Noto Sans KR',sans-serif;font-size:.85rem;font-weight:700;color:var(--soft);margin-left:7px}
+.it a{display:inline-block;margin-top:6px;font-size:.88rem;font-weight:800;color:var(--pine);text-decoration:none}
+.picks{margin-top:8px;border-top:1px dashed var(--line);padding-top:7px}
+.picks summary{cursor:pointer;font-size:.9rem;font-weight:800;color:var(--pine)}
+.picks ul{list-style:none;margin:6px 0 0;padding:0}
+.picks li{padding:6px 0}
+.picks li b{display:block;font-size:.96rem}
+.picks li span{font-size:.9rem;color:var(--soft)}
+.row{display:flex;gap:12px;align-items:flex-start}
+.row>img,.row>.ph{flex:0 0 68px;width:68px}
+.tx{flex:1;min-width:0}
+.it img{display:block;height:auto;max-height:96px;object-fit:cover;border-radius:4px 7px 7px 4px;box-shadow:0 2px 7px rgba(35,41,31,.22)}
+.ph{display:grid;place-items:center;height:68px;border-radius:8px;background:var(--pine-soft);font-size:1.5rem}
+.picks li{display:flex;gap:10px;align-items:flex-start}
+.picks li img,.picks li .ph{flex:0 0 46px;width:46px}
+.picks li .ph{height:46px;font-size:1.1rem}
+.bsub{margin:0 0 10px;font-size:.92rem;color:var(--soft)}
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}
+.bk{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.bk img{display:block;width:100%;height:auto;max-height:150px;object-fit:contain;border-radius:3px 7px 7px 3px;box-shadow:0 2px 7px rgba(35,41,31,.22)}
+.bk .ph{width:100%;height:110px}
+.bk .bt{font-size:.82rem;font-weight:700;line-height:1.3}
+.hero p.ask{margin-top:6px;color:var(--ink);font-weight:700}
+.hero p.ask a{color:var(--pine)}
+.cv{display:block;color:inherit;text-decoration:none}
+.row>.cv{flex:0 0 68px;width:68px}
+.row>.cv>img,.row>.cv>.ph{width:100%}
+.picks li .cv{flex:0 0 46px;width:46px}
+.picks li .cv img{width:100%}
+.bk .cv{width:100%}
+.bk .nl-like{align-self:center}.picks li .nl-like{margin-top:4px}.picks li .nl-like b{display:inline;font-size:inherit}
+.disc{margin:18px 0 0;font-size:.76rem;color:var(--soft);text-align:center}
+.it:has(.row>a.cv),.picks li:has(a.cv),.bk:has(a.cv){cursor:pointer}
+.rtab2{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:1.15fr .8fr 1.1fr;gap:6px;margin:12px -16px 0;padding:8px 16px;background:var(--bg)}
+.rtab2 button{border:1px solid var(--line);background:var(--surface);color:var(--soft);font:inherit;font-weight:800;font-size:.95rem;padding:9px 0;border-radius:11px;cursor:pointer}
+.rtab2 button.on{background:var(--pine);border-color:var(--pine);color:#fff}
+#bestSec{margin-top:12px}
+#gearSec{margin-top:12px}
+.gbc{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px;box-shadow:0 1px 2px rgba(43,42,38,.05)}
+.gbc .gt{font-weight:800;font-size:1rem;color:var(--ink)}
+.gbc .gw{margin-top:2px;font-size:.82rem;font-weight:700;color:var(--pine)}
+.gbc .gp{display:inline-block;margin-top:5px;font-size:.8rem;font-weight:800;color:var(--clay-ink);background:#FBEFE3;border-radius:6px;padding:2px 8px}
+.gbc .gd{margin:7px 0 0;font-size:.88rem;color:var(--soft);line-height:1.55}
+.gbc .gb{display:block;margin-top:11px;text-align:center;background:var(--pine);color:#fff;text-decoration:none;font-weight:800;font-size:.92rem;padding:11px;border-radius:12px}
+.gbc .gs{display:block;margin-top:7px;text-align:center;font-size:.8rem;font-weight:700;color:var(--pine)}
+.gbnone{text-align:center;color:var(--soft);font-size:.88rem;padding:30px 0}
+/* 대박책 제목 검색(2026-11-20) */
+.bsrch{margin:0 0 12px}
+.bsrch .in{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 6px 0 12px}
+.bsrch input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:16px;padding:10px 0;color:var(--ink);outline:none}
+.bsrch .x{border:0;background:none;font-size:16px;color:var(--soft);padding:6px 8px;cursor:pointer}
+.bsrch .res{margin:6px 2px 0;font-size:.82rem;color:var(--soft)}.bsrch .res:empty{display:none}
+#best .bk[hidden]{display:none!important}
+a.cv>img{box-shadow:0 1px 3px rgba(35,41,31,.24),0 6px 14px rgba(35,41,31,.28);transition:transform .1s,box-shadow .1s}
+a.cv:active>img{transform:translateY(2px);box-shadow:0 1px 3px rgba(35,41,31,.26)}
+/* 누를 수 있는 카드(쿠팡 링크 있음)는 버튼처럼 */
+.it:has(.row>a.cv){box-shadow:0 1px 2px rgba(35,41,31,.08),0 5px 14px rgba(35,41,31,.12);transition:transform .1s,box-shadow .1s;-webkit-tap-highlight-color:transparent}
+.it:has(.row>a.cv):active{transform:translateY(2px);box-shadow:0 1px 3px rgba(35,41,31,.14)}
+.row:has(>a.cv){position:relative;padding-right:26px}
+.row:has(>a.cv)::after{content:"›";position:absolute;right:0;top:28px;width:22px;height:22px;border-radius:50%;background:var(--pine);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;line-height:1;padding-bottom:2px}
+.picks li:has(a.cv){position:relative;padding-right:26px}
+.picks li:has(a.cv)::after{content:"›";position:absolute;right:0;top:50%;transform:translateY(-50%);color:var(--pine);font-weight:800;font-size:18px}
+.bk:has(a.cv){background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 6px 9px;box-shadow:0 1px 2px rgba(35,41,31,.08),0 5px 14px rgba(35,41,31,.12);transition:transform .1s;-webkit-tap-highlight-color:transparent}
+.bk:has(a.cv):active{transform:translateY(2px)}
+.bk:has(a.cv)::after{content:"책 보기 ›";margin-top:auto;font-size:.76rem;font-weight:800;color:var(--pine)}
+.foot{text-align:center;font-size:.8rem;color:var(--soft);padding:22px 0 40px}
+/* 엄마들 추천(2026-11-17, pick-posts.js) */
+.pp-bar{margin:10px 0 4px}.pp-add{display:block;width:100%;border:1.5px solid #E2A877;background:#FCEBDD;color:#8A4A1F;font:inherit;font-weight:800;font-size:.95rem;padding:11px 12px;border-radius:12px;cursor:pointer}
+.pp-note{margin:6px 2px 4px;font-size:.82rem;color:var(--soft)}
+.bk .pp-by{font-size:.72rem;font-weight:800;color:#8A4A1F;background:#FBEFE3;border-radius:6px;padding:1px 6px}.bk .pp-why{font-size:.74rem;color:var(--soft);line-height:1.35}
+.pp-del{border:0;background:none;color:var(--soft);font:inherit;font-size:.72rem;text-decoration:underline;cursor:pointer;padding:0 4px}
+.pp-acts{margin:8px 0 6px;background:#FFF8F0;border:1px solid #F0DCC6;border-radius:14px;padding:10px 12px}
+.pp-acts .pp-h{margin:0 0 6px;font-size:.9rem;font-weight:800;color:#8A4A1F}.pp-acts .pp-h span{font-weight:700;color:var(--soft)}
+.pp-act{display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px dashed #EBD7C0}.pp-act:first-of-type{border-top:0}
+.pp-act .tx{flex:1;min-width:0;font-size:.9rem;line-height:1.45}.pp-act .when{font-weight:800;color:var(--clay-ink)}.pp-with{display:block;font-size:.8rem;color:var(--soft)}
+.pp-vote{flex:none;display:inline-flex;align-items:center;gap:4px;border:0!important;background:none!important;box-shadow:none!important;color:#23291F!important;font:inherit;font-size:.82rem!important;font-weight:700!important;line-height:1;padding:3px 0!important;border-radius:0;cursor:pointer;-webkit-tap-highlight-color:transparent;white-space:nowrap;min-width:0}
+.pp-vote::before{content:"";display:block;width:20px;height:20px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 8a2 2 0 0 1-1.9 1.4H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 8a2 2 0 0 1-1.9 1.4H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.pp-vote.on::before{content:"";display:block;width:20px;height:20px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 8a2 2 0 0 1-1.9 1.4H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 8a2 2 0 0 1-1.9 1.4H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9Z'/%3E%3C/svg%3E") center/contain no-repeat;color:#245648}
+.pp-vote:active::before{transform:scale(.85)}
+.pp-ov{position:fixed;inset:0;z-index:50;background:rgba(20,26,18,.45);display:flex;align-items:flex-start;justify-content:center;padding:16px 12px;overflow:auto}
+.pp-box{width:100%;max-width:460px;background:var(--surface);border-radius:18px;padding:16px;box-shadow:0 12px 30px rgba(0,0,0,.25)}.pp-box h3{margin:0 0 10px;font-size:1.05rem}
+.pp-box label{display:block;font-size:.88rem;font-weight:800;margin:10px 0 0}.pp-box label span{font-weight:500;color:var(--soft)}
+.pp-box input{display:block;width:100%;margin-top:5px;border:1px solid var(--line);border-radius:10px;padding:10px 11px;font:inherit;font-size:16px;background:#fff}
+.pp-warn{margin:10px 0 0;font-size:.78rem;color:var(--soft)}.pp-err{margin:4px 0 0;min-height:1em;font-size:.82rem;color:#a2231d}
+.pp-btns{display:flex;gap:8px;margin-top:8px}.pp-btns button{flex:1;border:0;border-radius:11px;padding:11px;font:inherit;font-weight:800;cursor:pointer}.pp-cancel{background:#ECEEE6;color:var(--ink)}.pp-ok{background:var(--pine);color:#fff}
+.pp-rv{display:inline-flex!important;margin-top:8px}
+/* 2026-11-18 운영자 요청: 맨 위 설명 글씨 줄임 */
+h1{font-size:20px}.hero p{font-size:.85rem}.hero p.ask{font-size:.85rem}
+/* 2026-11-20 운영자: 걸어온 길 카드 작게 */
+.it{padding:9px 11px;margin-top:6px;border-radius:12px}
+.it b{font-size:.92rem}.it .k{font-size:.66rem;padding:0 6px}
+.it p{margin:2px 0 0;font-size:.82rem;line-height:1.45}.it .date{font-size:.76rem}
+.row{gap:10px}.row>img,.row>.ph,.row>.cv{flex:0 0 50px!important;width:50px!important}.it img{max-height:70px}.row>.ph{height:50px;font-size:1.2rem}
+.row:has(>a.cv)::after{top:16px;width:20px;height:20px;font-size:13px}
+.it .pp-rv{margin-top:5px}
+.picks{margin-top:6px;padding-top:5px}.picks summary{font-size:.8rem}
+/* 2026-11-20 운영자: 대박책은 표지만, 한 줄에 5권(제목·추천 글은 빼고 재밌어요는 하트+숫자만) */
+.bgrid{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px 6px}
+.bgrid .bk{gap:4px}.bgrid .bk .bt,.bgrid .bk .pp-why{display:none}
+.bgrid .bk img{max-height:none}.bgrid .bk .ph{height:76px;font-size:1.2rem}
+.bgrid .bk .rp{font-size:.66rem;margin-top:0}
+.bgrid .bk .pp-by{font-size:.56rem;padding:1px 4px;white-space:nowrap}
+.bgrid .pp-del{font-size:.56rem;padding:1px 4px}
+/* 표지 칸 높이를 맞춰 재밌어요 줄이 나란히(카드) */
+.bgrid{align-items:stretch}
+.bgrid .bk,.bgrid .bk:has(a.cv){background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 4px 6px;box-shadow:0 1px 2px rgba(35,41,31,.06)}.bgrid .bk:has(a.cv)::after{content:none}
+.bgrid .bk .cv{width:100%;height:84px;display:flex;align-items:flex-end;justify-content:center}
+.bgrid .bk .cv img{width:auto;height:auto;max-width:100%;max-height:100%}
+.bgrid .bk .cv .ph{width:100%;height:100%}
+.bgrid .bk .nl-like{margin-top:auto}
+/* 2026-11-20 운영자: 대박책 한 줄 3권, 재밌어요·후기는 인스타 좋아요·댓글처럼 테두리 없이 아이콘+숫자로 표지 아래 왼쪽에 */
+.bgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px}
+.bgrid .bk{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;align-content:flex-start;gap:4px 12px}
+.bgrid .bk,.bgrid .bk:has(a.cv){padding:8px 8px 7px}
+.bgrid .bk .cv,.bgrid .bk>.ph,.bgrid .bk .pp-by,.bgrid .bk .rp{flex:0 0 100%;text-align:center}
+.bgrid .bk .cv{height:132px}
+.bgrid .bk .nl-like,.bgrid .bk .nl-rv{margin:0!important;align-self:center}
+/* 2026-11-30 운영자: 표지·카드는 쿠팡, 책 화면은 앱 안에서만 보이는 '책 정보' 버튼(book-link.js)으로 */
+.bgrid .bk .nb-info{margin-left:auto;align-self:center;font-size:10.5px;padding:3px 7px}.picks li .nb-info{margin-top:5px}
+.bgrid .bk .ph.pt{display:flex;align-items:center;justify-content:center;padding:8px;font-size:.78rem!important;font-weight:800;line-height:1.3;color:var(--ink);text-align:center;overflow:hidden;word-break:keep-all;border-radius:4px 8px 8px 4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="./">← 나이테</a></div>
+  <header class="hero">
+    <h1>나이테 Pick</h1>
+    <p>나이테가 5개월부터 읽혀 본 영어책·영상입니다.</p>
+  </header>
+  <!-- 나이테 Pick 탭(2026-12-02 운영자): 이름은 버튼 글씨만 바꾸면 됨. data-t(칸 id)는 KPI용이라 그대로 -->
+  <nav class="rtab2" id="rtab2"><button type="button" class="on" data-t="list">시기별 책·영상</button><button type="button" data-t="bestSec">대박책</button><button type="button" data-t="gearSec">엄마표 준비물</button></nav>
+  <main id="list"></main>
+  <section id="gearSec" hidden><p class="bsub">엄마표영어 할 때 필요한 준비물입니다.</p><div id="gear"></div></section>
+  <section id="bestSec" hidden><p class="bsub">나이테가 읽혀서 반응이 좋았던 책과 엄마들 추천 책입니다. 👍 추천 많은 순.</p><div class="bsrch"><div class="in"><span aria-hidden="true">🔍</span><input id="bq" type="text" placeholder="책 제목으로 찾기" autocomplete="off" enterkeyhint="search" aria-label="책 제목으로 찾기"><button type="button" class="x" id="bqx" aria-label="지우기" hidden>✕</button></div><p class="res" id="bqr" aria-live="polite"></p></div><div class="bgrid" id="best"></div></section>
+  <p class="disc" id="disc" hidden>※ 이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  <p class="foot">© 2026 나이테 영어책육아 메이트</p>
+</div>
+<script>if(/[?&]embed=/.test(location.search)){document.write('<style>.bgrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:14px 8px!important}.bgrid .bk,.bgrid .bk:has(a.cv){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;gap:4px 6px!important;border-radius:0}.bgrid .bk .cv{height:auto!important;aspect-ratio:3/4;display:block!important;border-radius:2px 5px 5px 2px;overflow:hidden;box-shadow:0 1px 3px rgba(35,41,31,.22),0 3px 8px rgba(35,41,31,.14)}.bgrid .bk .cv img{width:100%!important;height:100%!important;max-height:none!important;object-fit:cover;box-shadow:none!important;border-radius:0!important}.bgrid .bk .nl-rv{display:none!important}.bgrid .bk .nl-like{font-size:11px!important}.bgrid .bk .nl-like::before{width:15px;height:15px}.bgrid .bk .nb-info{flex:0 0 auto;margin:0!important;font-size:10.5px;padding:3px 8px}.top{display:none}.hero{padding-top:12px}html{font-size:15px}.hero h1{font-size:19px}.rtab2{margin-top:8px;padding:6px 16px}.rtab2 button{font-size:13.5px;padding:7px 0}.pp-add{font-size:13.5px;padding:8px 12px}html details.ag>summary .an{font-size:17px}</style>');}</script>
+<script>/* 나이테 120 소개에서 왔으면(?back=c120) 맨 위에 '← 나이테 120' — 앱 안(embed)에서도 돌아갈 수 있게(2026-11-20) */
+(function(){var q;try{q=new URLSearchParams(location.search);}catch(e){return;}var bk=q.get('back');if(bk!=='c120'&&bk!=='pick')return;var e=q.get('embed'),t=document.querySelector('.top');if(!t)return;
+  if(bk==='pick'){var hr=document.querySelector('.hero');if(hr)hr.style.display='none';} /* 2026-12-02 운영자: Pick에서 들어온 화면엔 '나이테 Pick' 제목 다시 안 띄움 */
+  t.innerHTML=bk==='pick'?'<a href="pick.html?embed='+encodeURIComponent(e||'record')+'">← 책 추천</a>':'<a href="challenge.html?tab=about'+(e?'&embed='+encodeURIComponent(e):'')+'">← 나이테 120</a>'; /* 2026-12-02: 나이테 Pick '더 보기'에서 왔으면 ← 나이테 Pick */t.style.justifyContent='flex-start';if(e){t.style.setProperty('display','flex','important');}})();</script>
+<script src="road-data.js?v=20261202a"></script>
+<script>
+/* 드니 나이: 2021년 1월생 기준. 카드 = 개월, 연도 제목 = 연 나이 */
+function age(w){var m=/(\d{4})년 (\d{1,2})월/.exec(w);return m?((+m[1]-2021)*12+(+m[2])-1)+'개월':'';}
+var LINKS={};
+function lk(t,i){return LINKS[roadKey(t)]||(i&&i.buy)||"";}
+var LP={};function pr(u){return u&&LP[u]>0?'<span class="rp">'+Math.round(LP[u]).toLocaleString('ko-KR')+'원</span>':'';}
+function wrap(u,h,t){return u?'<a class="cv" href="'+u.replace(/"/g,"&quot;")+'" target="_blank" rel="noopener sponsored nofollow" data-buy="'+String(t).replace(/"/g,"&quot;")+'">'+h+"</a>":h;}
+function _ie(x){var o=document.createElement('span');o.className='ph';o.textContent='📚';x.replaceWith(o);}
+function img(c){return '<img loading="lazy" src="'+(c.indexOf('road/')===0||c.indexOf('http')===0?c:'https://covers.openlibrary.org/b/'+c+'-M.jpg')+'" alt="" onerror="_ie(this)">';}
+function cov(i){if(i.photo)return '<img loading="lazy" src="'+i.photo+'" alt="">';if(i.c)return img(i.c);var m={'영상':'🎬','노래':'🎵','노래책':'🎵','구매':'📦'};return '<span class="ph">'+(m[i.k]||'📚')+'</span>';}
+function paintRoad(){function e(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+/* 개월 수로 다시 묶기: 1~12개월=1살, 13~24개월=2살 … (연도 대신 아이 나이 기준) */
+var AG=[];ROAD.forEach(function(y){y[1].forEach(function(i){var m=parseInt(age(i.w),10)||0,g=Math.max(1,Math.ceil(m/12));(AG[g]=AG[g]||[]).push(i);});});
+AG=AG.map(function(l,g){return l?[g,l]:null;}).filter(Boolean);
+var GH=(typeof GEAR!=='undefined'&&GEAR.length)?GEAR.map(function(i){
+ return '<article class="it"><div class="row">'+wrap(i.buy,cov(i),i.n)+'<div class="tx"><div class="h"><b>'+e(i.n)+'</b><span class="k">준비물</span></div><p>'+e(i.d)+'</p></div></div></article>';}).join(''):''; // 2026-12-02 운영자: 도구함 → '엄마표 준비물' 탭
+document.getElementById('gear').innerHTML=GH;
+document.getElementById('list').innerHTML=AG.map(function(y,yi){var g=y[0];
+ return '<details class="ag"><summary><span class="an">'+g+'살</span><span class="ar">'+((g-1)*12+1)+'~'+(g*12)+'개월 · '+y[1].length+'개</span></summary>'+y[1].map(function(i){
+ return '<article class="it">'+'<div class="row">'+wrap(lk(i.n,i),cov(i),i.n)+'<div class="tx"><div class="h"><b>'+e(i.n)+'</b><span class="k">'+e(i.k)+'</span>'+pr(lk(i.n,i))+'</div><p><span class="when">'+e(age(i.w))+'</span><br>'+e(i.d)+'</p>'+
+  (i.picks?'<details class="picks"><summary>대박책 '+i.picks.length+'권 보기</summary><ul>'+i.picks.map(function(x){return '<li>'+wrap(lk(x[0]),(x[1]?img(x[1]):'<span class="ph">📚</span>'),x[0])+'<div><b>'+e(x[0])+'</b>'+pr(lk(x[0]))+'<span>'+e(x[2])+'</span><button type="button" data-like="'+e(x[0])+'" hidden></button></div></li>';}).join('')+'</ul></details>':'')+
+  (i.story?'<a href="'+e(i.story)+'" target="_blank" rel="noopener">우리 집 이야기 ›</a>':'')+'</div></div></article>';}).join('')+'</details>';}).join('');
+document.getElementById('best').innerHTML=BEST.map(function(b){return '<div class="bk">'+(function(u,h){return u?wrap(u,h,b[0]):'<span class="cv">'+h+'</span>';})(lk(b[0]),(b[1]?img(b[1]):'<span class="ph">📚</span>'))+'<span class="bt">'+e(b[0])+'</span>'+pr(lk(b[0]))+'<button type="button" data-like="'+e(b[0])+'" hidden></button></div>';}).join('');
+document.getElementById('disc').hidden=!Object.keys(LINKS).length&&!GH&&!ROAD.some(function(y){return y[1].some(function(i){return i.buy;});});}
+paintRoad();
+(function(){var m=/[?&]tab=(list|bestSec|gearSec)\b/.exec(location.search);if(!m)return;["list","bestSec","gearSec"].forEach(function(id){document.getElementById(id).hidden=id!==m[1];});[].forEach.call(document.getElementById("rtab2").children,function(x){x.classList.toggle("on",x.dataset.t===m[1]);});})(); // 나이테 Pick '더 보기'(2026-12-02)
+document.getElementById("rtab2").addEventListener("click",function(e){var b=e.target.closest("[data-t]");if(!b)return;["list","bestSec","gearSec"].forEach(function(id){document.getElementById(id).hidden=id!==b.dataset.t;});if(window.naitePickEv)window.naitePickEv('pick_tab',{t:b.textContent});[].forEach.call(this.children,function(x){x.classList.toggle("on",x===b);});window.scrollTo(0,0);});
+(function(){var U='https://vvfqrewseibjdwcuscaz.supabase.co',K='sb_publishable_3fPCK8UtW4E8iyxfiCit6w_YJlqBxRi',H={apikey:K,Authorization:'Bearer '+K};
+  fetch(U+'/rest/v1/road_links?select=key,buy_url',{headers:H}).then(function(r){return r.ok?r.json():[];}).then(function(rows){var n=0;(rows||[]).forEach(function(r){if(r.buy_url){LINKS[r.key]=r.buy_url;n++;}});if(n)paintRoad();}).catch(function(){});
+  // 쿠팡 가격(관리자 입력, link_prices)
+  fetch(U+'/rest/v1/link_prices?select=url,price',{headers:H}).then(function(r){return r.ok?r.json():[];}).then(function(rows){var n=0;(rows||[]).forEach(function(r){if(r.price>0){LP[r.url]=r.price;n++;}});if(n)paintRoad();}).catch(function(){});
+  document.addEventListener('click',function(ev){var t=ev.target;
+    // 카드·대박책 어디를 눌러도 책정보(표지 링크)로. 다른 링크·대박책 펼치기는 그대로
+    if(t.closest&&!t.closest('a,summary')){var one=t.closest('.picks li,.bk'),cv=null;
+      if(one)cv=one.querySelector('a.cv');else if(!t.closest('details.picks')){var c=t.closest('.it');if(c)cv=c.querySelector('.row>a.cv');}
+      if(cv){cv.click();return;}}
+    var a=t.closest&&t.closest('a[data-buy]');if(!a)return;try{if(localStorage.getItem('naite_notrack')==='1')return;
+    fetch(U+'/rest/v1/events',{method:'POST',headers:{apikey:K,Authorization:'Bearer '+K,'Content-Type':'application/json',Prefer:'return=minimal'},keepalive:true,body:JSON.stringify({type:'buy_click',session_id:localStorage.getItem('joy_sid')||'anon',path:location.pathname,meta:{title:a.dataset.buy,page:'걸어온 길'}})}).catch(function(){});}catch(e){}});
+})();
+</script>
+<script>/* 대박책 제목 검색(2026-11-20): 띄어쓰기·대소문자·기호 무시. 엄마들 추천 책도 같이. 검색어는 best_search 로 집계 */
+(function(){var q=document.getElementById('bq'),x=document.getElementById('bqx'),r=document.getElementById('bqr'),box=document.getElementById('best');if(!q||!box)return;
+  function nz(t){return String(t||'').toLowerCase().replace(/[^0-9a-z가-힣]/g,'');}
+  var lastLog='',tm=null;
+  function logQ(v,n){if(!v||v===lastLog||v.length<2)return;lastLog=v;try{if(localStorage.getItem('naite_notrack')==='1')return;var A='sb_publishable_3fPCK8UtW4E8iyxfiCit6w_YJlqBxRi',sid=localStorage.getItem('joy_sid')||'anon',src=/[?&]embed=record/.test(location.search)?'record':'';
+    fetch('https://vvfqrewseibjdwcuscaz.supabase.co/rest/v1/events',{method:'POST',keepalive:true,headers:{apikey:A,Authorization:'Bearer '+A,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({type:'best_search',session_id:sid,path:location.pathname,meta:{q:v.slice(0,30),hits:n,page:'나이테 Pick',src:src}})}).catch(function(){});}catch(e){}}
+  function run(){var raw=q.value.trim(),k=nz(raw),n=0,ws=raw.split(/\s+/).map(nz).filter(Boolean);x.hidden=!raw;
+    [].forEach.call(box.querySelectorAll('.bk'),function(b){var t=b.querySelector('.bt'),tt=nz(t&&t.textContent),hit=!k||tt.indexOf(k)>=0||ws.every(function(w){return tt.indexOf(w)>=0;});b.hidden=!hit;if(hit&&k)n++;});
+    r.textContent=k?(n?n+'권 찾았어요':'찾는 책이 없어요'):'';
+    clearTimeout(tm);if(k)tm=setTimeout(function(){logQ(raw,n);},1200);}
+  q.addEventListener('input',run);
+  q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();try{q.blur();}catch(x){}}});
+  x.addEventListener('click',function(){q.value='';run();q.focus();});
+  new MutationObserver(function(){if(q.value.trim())run();}).observe(box,{childList:true});
+})();</script>
+<script>/* 나이테 Pick 이벤트(pick_tab 등). 공구 추천 탭은 2026-12-02 운영자 결정으로 뺌 */
+(function(){
+  window.naitePickEv=function(type,meta){try{if(localStorage.getItem('naite_notrack')==='1')return;var A='sb_publishable_3fPCK8UtW4E8iyxfiCit6w_YJlqBxRi';meta=meta||{};meta.page='나이테 Pick';meta.src=/[?&]embed=record/.test(location.search)?'record':'';
+    fetch('https://vvfqrewseibjdwcuscaz.supabase.co/rest/v1/events',{method:'POST',keepalive:true,headers:{apikey:A,Authorization:'Bearer '+A,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({type:type,session_id:localStorage.getItem('joy_sid')||'anon',path:location.pathname,meta:meta})}).catch(function(){});}catch(x){}};
+})();
+</script>
+<script src="track.js" defer></script>
+<script src="likes.js?v=20261201b" data-page="나이테 Pick"></script>
+<script src="swipe-tabs.js?v=20261202a" data-tabs="#rtab2" data-on=".on"></script>
+<script src="reviews.js?v=20261120b" data-page="나이테 Pick"></script>
+<script src="book-link.js?v=20261211a" data-sel="#best .bk .cv, .picks li > a.cv, .picks li > img, .picks li > .ph" data-box=".bk,.picks li" data-in=":scope > div" data-from="pick"></script>
+<script src="pick-posts.js?v=20261120e"></script>
+</body>
+</html>
